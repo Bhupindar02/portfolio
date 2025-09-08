@@ -26,6 +26,25 @@ themeToggle.addEventListener("click", () => {
     ease: "power2.inOut",
   });
 });
+// gmail setup for contact page
+
+  (function () {
+    emailjs.init("JVDrNT9wJvmRfw56L"); // 👈 replace with your Public Key
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    emailjs
+      .sendForm("service_ywk0hvf", "template_7dvrye9", this)
+      .then(() => {
+        alert("Message sent successfully!");
+        this.reset();
+      })
+      .catch((err) => {
+        alert("Failed to send. Error: " + JSON.stringify(err));
+      });
+  });
 
 //mobile menue management
 const menueToggle = document.getElementById("menuToggle");
