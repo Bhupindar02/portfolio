@@ -20,7 +20,7 @@ themeToggle.addEventListener("click", () => {
   //Animate theme toggle
   gsap.to(themeToggle, {
     scale: 0.9,
-    duration: 0.3,
+    duration: 0.2,
     yoyo: true,
     repeat: 1,
     ease: "power2.inOut",
